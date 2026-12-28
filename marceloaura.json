@@ -1,0 +1,12 @@
+{
+  "name": "Asfalto Total",
+  "short_name": "Asfalto Total",
+  "start_url": "Corrida.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111133",
+  "theme_color": "#111133",
+  "icons": [
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
